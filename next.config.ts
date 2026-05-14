@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /** Hide the bottom-left route / Turbopack dev badge; errors still use the overlay. */
+  devIndicators: false,
 };
 
 export default nextConfig;
